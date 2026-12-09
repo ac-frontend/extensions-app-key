@@ -1,5 +1,6 @@
 import { useState } from "react";
 import data from "./data.js";
+import NavBar from "./components/NavBar.jsx";
 import Button from "./components/Button.jsx";
 import ExtensionForm from "./components/ExtensionForm.jsx";
 import CardList from "./components/CardList.jsx";
@@ -8,6 +9,11 @@ import "./App.css";
 function App() {
   const [extensions, setExtensions] = useState(data);
   const [filter, setFilter] = useState("all");
+  const [theme, setTheme] = useState("dark");
+
+  function toggleTheme() {
+    setTheme(theme === "dark" ? "light" : "dark");
+  }
 
   function removeExtension(id) {
     setExtensions(extensions.filter((extension) => extension.id !== id));
@@ -35,7 +41,8 @@ function App() {
   });
 
   return (
-    <div className="app">
+    <div className={`app ${theme}`}>
+      <NavBar theme={theme} onToggleTheme={toggleTheme} />
       <main className="page">
         <div className="page-top">
           <h1>Extensions List</h1>

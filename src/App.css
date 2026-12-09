@@ -21,6 +21,11 @@ body { margin: 0; font-family: system-ui, Arial, sans-serif; }
 .add-form label:nth-child(2) { flex: 2 1 300px; }
 .add-form input[type="text"] { padding: 8px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); }
 .add-form .check { flex: 0 0 auto; flex-direction: row; align-items: center; gap: 8px; padding-bottom: 10px; }
+
+.app.light { --bg: #eef3fb; --card: #ffffff; --text: #091337; --line: #c4cbd8; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: var(--card); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; font-size: 1.2rem; }
+.theme-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; }
 .toggle { display: flex; align-items: center; width: 44px; height: 24px; padding: 3px; border: none; border-radius: 999px; cursor: pointer; }
 .toggle.on { background: #ee5f54; justify-content: flex-end; }
 .toggle.off { background: #a9a9a9; justify-content: flex-start; }
