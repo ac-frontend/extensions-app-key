@@ -1,6 +1,7 @@
 import Toggle from "./Toggle.jsx";
+import Button from "./Button.jsx";
 
-function Card({ logo, name, description, isActive }) {
+function Card({ id, logo, name, description, isActive, onRemove, onUpdate }) {
   return (
     <div className="card">
       <div className="card-header">
@@ -11,7 +12,8 @@ function Card({ logo, name, description, isActive }) {
         </div>
       </div>
       <div className="card-actions">
-        <Toggle isActive={isActive} />
+        <Button text="Remove" className="btn remove-btn" onClick={() => onRemove(id)} />
+        <Toggle isActive={isActive} onChange={(checked) => onUpdate(id, checked)} />
       </div>
     </div>
   );

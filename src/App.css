@@ -7,7 +7,14 @@ body { margin: 0; font-family: system-ui, Arial, sans-serif; }
 .card h2 { margin: 0; font-size: 1.2rem; }
 .card p { margin: 4px 0 0; font-size: 0.9rem; }
 .card-list { display: flex; flex-wrap: wrap; gap: 24px; }
-.card-actions { display: flex; justify-content: flex-end; align-items: center; margin-top: 16px; }
+
+.page-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.page-top h1 { margin: 0; font-size: 2rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { padding: 8px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; cursor: pointer; }
+.btn.selected { background: #ee5f54; border-color: #ee5f54; color: #091337; }
+.card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+.remove-btn:hover { background: #ee5f54; border-color: #ee5f54; color: #091337; }
 .toggle { display: flex; align-items: center; width: 44px; height: 24px; padding: 3px; border: none; border-radius: 999px; cursor: pointer; }
 .toggle.on { background: #ee5f54; justify-content: flex-end; }
 .toggle.off { background: #a9a9a9; justify-content: flex-start; }
