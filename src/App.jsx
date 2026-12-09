@@ -1,6 +1,7 @@
 import { useState } from "react";
 import data from "./data.js";
 import Button from "./components/Button.jsx";
+import ExtensionForm from "./components/ExtensionForm.jsx";
 import CardList from "./components/CardList.jsx";
 import "./App.css";
 
@@ -20,6 +21,13 @@ function App() {
     );
   }
 
+  function addExtension(newExtension) {
+    setExtensions([
+      ...extensions,
+      { ...newExtension, id: Date.now(), logo: "./assets/logo.svg" },
+    ]);
+  }
+
   const filteredExtensions = extensions.filter((extension) => {
     if (filter === "active") return extension.isActive;
     if (filter === "inactive") return !extension.isActive;
@@ -37,6 +45,7 @@ function App() {
             <Button text="Inactive" className={filter === "inactive" ? "btn selected" : "btn"} onClick={() => setFilter("inactive")} />
           </div>
         </div>
+        <ExtensionForm onAdd={addExtension} />
         <CardList
           extensions={filteredExtensions}
           onRemove={removeExtension}

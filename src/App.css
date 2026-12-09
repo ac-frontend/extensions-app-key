@@ -15,6 +15,12 @@ body { margin: 0; font-family: system-ui, Arial, sans-serif; }
 .btn.selected { background: #ee5f54; border-color: #ee5f54; color: #091337; }
 .card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
 .remove-btn:hover { background: #ee5f54; border-color: #ee5f54; color: #091337; }
+
+.add-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; padding: 16px 20px; margin-bottom: 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+.add-form label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 200px; font-weight: 600; font-size: 0.9rem; }
+.add-form label:nth-child(2) { flex: 2 1 300px; }
+.add-form input[type="text"] { padding: 8px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); }
+.add-form .check { flex: 0 0 auto; flex-direction: row; align-items: center; gap: 8px; padding-bottom: 10px; }
 .toggle { display: flex; align-items: center; width: 44px; height: 24px; padding: 3px; border: none; border-radius: 999px; cursor: pointer; }
 .toggle.on { background: #ee5f54; justify-content: flex-end; }
 .toggle.off { background: #a9a9a9; justify-content: flex-start; }
