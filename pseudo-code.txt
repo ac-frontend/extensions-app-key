@@ -1,0 +1,19 @@
+==================================
+🧠 EXTENSIONS APP — VERSION 1 PSEUDO-CODE (KEY)
+==================================
+
+Part 1: Checkpoint 1, plan your card
+  1. What does one extension object look like? List its properties.
+     An extension has an id, a logo (the path to an image), a name, a description and an isActive value (true or false).
+
+  2. How will you get the first extension out of the array?
+     Import the data from data.js. The array is called data. The first extension is data[0], because arrays start counting at 0. Save it in a variable called extension.
+
+  3. What will the page show? List everything, from top to bottom.
+     A heading that says Extensions List. Under it, one card for the first extension.
+
+  4. Where does each piece of the card come from?
+     The logo comes from extension.logo, the name from extension.name and the description from extension.description. They are shown with curly braces.
+
+  5. How will the logo and the text be laid out inside the card?
+     A div for the card. Inside it, a Flexbox container with the logo on the left and the name and description on the right. Add a gap, a border, rounded corners and padding in App.css.
