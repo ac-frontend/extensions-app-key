@@ -19,17 +19,11 @@ Part 1: Checkpoint 1, plan your card
      A div for the card. Inside it, a Flexbox container with the logo on the left and the name and description on the right. Add a gap, a border, rounded corners and padding in App.css.
 
 Part 2: Checkpoint 2, plan all the cards
-  1. How will you go through every extension in the array instead of picking one out?
-     Use .map() on the data array. It runs once for every extension and hands back a new array, this time of cards.
+  1. How will you show every extension in the array?
+     Use .map() on the data array. For each extension, return a card. Give each card a key with the extension's id.
 
-  2. What will you call the parameter that holds one extension at a time?
-     extension. Each time around the map it is a different object from the array.
+  2. What do you need to do to show a line that says whether each extension is active or inactive?
+     Inside the .map() callback, make a variable called status. Use if/else: if extension.isActive is true, status is a template literal like `${extension.name} is active`. Otherwise it says inactive. Show status in the card.
 
-  3. Which parts of the card change for each extension, and which parts stay the same?
-     The logo, the name and the description change, because they come from the parameter. The tags and the class names stay the same, because the card is written once.
-
-  4. What will you use for the key, and why does it have to be different for every card?
-     extension.id. React uses it to tell the cards apart, so it has to be different for each one. Without it the console warns about a missing key.
-
-  5. How will the cards be laid out on the page so they wrap onto new rows?
-     Put all the cards in a div that is a Flexbox container with flex-wrap, and add a gap between cards.
+  3. How will the cards be laid out on the page?
+     Put all the cards in a div that is a Flexbox container with flex-wrap, so the cards wrap onto new rows. Add a gap between cards.
