@@ -26,6 +26,9 @@ body { margin: 0; font-family: system-ui, Arial, sans-serif; }
 .navbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: var(--card); border-bottom: 1px solid var(--line); }
 .brand { font-weight: 700; font-size: 1.2rem; }
 .theme-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; }
+
+.message { margin: 0 0 16px; }
+.error { margin: 0 0 16px; color: #ee5f54; }
 .toggle { display: flex; align-items: center; width: 44px; height: 24px; padding: 3px; border: none; border-radius: 999px; cursor: pointer; }
 .toggle.on { background: #ee5f54; justify-content: flex-end; }
 .toggle.off { background: #a9a9a9; justify-content: flex-start; }

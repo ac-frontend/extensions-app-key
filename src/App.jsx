@@ -1,15 +1,33 @@
-import { useState } from "react";
-import data from "./data.js";
+import { useState, useEffect } from "react";
 import NavBar from "./components/NavBar.jsx";
 import Button from "./components/Button.jsx";
 import ExtensionForm from "./components/ExtensionForm.jsx";
 import CardList from "./components/CardList.jsx";
 import "./App.css";
 
+const API_URL = "https://raw.githubusercontent.com/ac-frontend/extensions-app-instructions/main/version-3/data.json";
+
 function App() {
-  const [extensions, setExtensions] = useState(data);
+  const [extensions, setExtensions] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
   const [filter, setFilter] = useState("all");
   const [theme, setTheme] = useState("dark");
+
+  useEffect(() => {
+    async function loadExtensions() {
+      try {
+        const response = await fetch(API_URL);
+        if (!response.ok) throw new Error("Request failed");
+        const data = await response.json();
+        setExtensions(data);
+      } catch (err) {
+        setError("Could not load extensions. Please try again.");
+      }
+      setLoading(false);
+    }
+    loadExtensions();
+  }, []);
 
   function toggleTheme() {
     setTheme(theme === "dark" ? "light" : "dark");
@@ -52,6 +70,8 @@ function App() {
             <Button text="Inactive" className={filter === "inactive" ? "btn selected" : "btn"} onClick={() => setFilter("inactive")} />
           </div>
         </div>
+        {loading && <p className="message">Loading...</p>}
+        {error && <p className="error">{error}</p>}
         <ExtensionForm onAdd={addExtension} />
         <CardList
           extensions={filteredExtensions}
