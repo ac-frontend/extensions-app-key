@@ -1,18 +1,11 @@
-# 🧩 Extensions App
+# Extensions App (instructor key)
 
-This is the starter code for the Extensions Manager.
+Private. Do not share with students.
 
-**Instructions:** [`extensions-app-instructions`](https://github.com/ac-frontend/extensions-app-instructions)
-
-## What is here
-
-- `src/data.js`: the list of extensions
-- `public/assets`: the logos and icons
-- `src/App.jsx`: a blank starting point
-
-## Run it
+Each Checkpoint is one commit with a tag. To see the code at a Checkpoint:
 
 ```bash
-npm install
-npm run dev
+git checkout version-1-checkpoint-1
 ```
+
+Tags, in order: `version-1-checkpoint-1`, `version-1-checkpoint-2`, `version-2-checkpoint-1`, `version-2-checkpoint-2`, `version-3-checkpoint-1`, `version-3-checkpoint-2`, `version-3-checkpoint-3`. Use `git checkout main` to come back to the finished app.
